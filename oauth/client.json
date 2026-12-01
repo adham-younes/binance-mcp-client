@@ -1,0 +1,9 @@
+{
+  "client_id": "https://adham-younes.github.io/binance-mcp-client/oauth/client.json",
+  "client_name": "Adham Lab Agent",
+  "client_uri": "https://adham-younes.github.io/binance-mcp-client/",
+  "redirect_uris": ["https://adham-younes.github.io/binance-mcp-client/oauth/callback.html"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
